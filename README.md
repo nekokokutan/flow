@@ -1,4 +1,4 @@
-<p align="center"><img src="media/flow.png" alt="" width="96" style="border-radius:50%"></p>
+<p align="center"><img src="media/flow.png" alt="" width="96"></p>
 
 <h1 align="center">Flow | Discord Bot</h1>
 
@@ -6,14 +6,15 @@
 
 <p align="center">
   Moderation, tickets, roles, music, fishing, minigames and translation in one place.<br>
-  Add it to your server, open <code>/config</code> and you're set. Verified by Discord.
+  Add it to your server, open <code>/config</code> and you're set. Verified by Discord.<br>
+  <sub>Command names are in Portuguese, their descriptions show up in Portuguese or English.</sub>
 </p>
 
 <p align="center">
   <a href="https://discord.com/oauth2/authorize?client_id=1511371146585571438&permissions=1421084191990&scope=bot%20applications.commands"><img src="media/add.png" alt="Add Flow to your Discord server, free" width="340"></a>
 </p>
 
-<p align="center"><a href="https://discord.com/oauth2/authorize?client_id=1511371146585571438&permissions=1421084191990&scope=bot%20applications.commands">Add to your server</a> · <a href="https://dc.7zone.com.br">Try it on the 7ZONE Discord</a> · <a href="https://bot.7zone.com.br">Website</a> · <a href="#-every-command">Every command</a></p>
+<p align="center"><a href="#-free-and-what-premium-adds">What's free</a> · <a href="#-is-it-safe">Is it safe?</a> · <a href="https://dc.7zone.com.br">Try it on the 7ZONE Discord</a> · <a href="https://bot.7zone.com.br">Website</a> · <a href="#-every-command">Every command</a></p>
 
 <br>
 
@@ -38,16 +39,18 @@
 | Translate a message, flag-reaction translation | ✓ | ✓ |
 | Music | 20-minute sessions | No time limit |
 | Social alerts | 1 per platform | 3 (Premium) or 10 (Elite) |
-| AI chat, TTS, video and audio download, stealing emojis | | ✓ |
+| AI chat, TTS, video and audio download, copying emojis from other servers | | ✓ |
 | Channel that translates everything by itself | | ✓ |
 
-**Premium** comes free when the server owner boosts the [7ZONE Discord](https://dc.7zone.com.br). **Elite** is a monthly plan per server, with a **14-day free trial**. Details and prices at [bot.7zone.com.br](https://bot.7zone.com.br).
+**Premium** has no price of its own: you get it by boosting the [7ZONE Discord](https://dc.7zone.com.br) (a boost is a paid Discord perk, also included with Nitro). It covers 2 servers of up to 100 members. **Elite** is a monthly plan per server, with a **14-day free trial**. Details and prices at [bot.7zone.com.br](https://bot.7zone.com.br).
 
-File conversion (`/conversao`), vectorizing (`/vetorizar`) and image tools (`/imagem`) are a personal perk for 7ZONE boosters and buyers, not a server feature.
+File conversion (`/conversao`), vectorizing (`/vetorizar`) and image tools (`/imagem`) are personal: they work for whoever boosts 7ZONE or bought a plan, not for the whole server.
+
+Coins, bets and slots are just part of the game. Coins are worth nothing in real money and can't be bought or sold for it.
 
 ## ✦ Get started
 
-1. Click **Add to Discord** above and pick your server. It doesn't ask for Administrator, only what its features use.
+1. Click **[Add to Discord](https://discord.com/oauth2/authorize?client_id=1511371146585571438&permissions=1421084191990&scope=bot%20applications.commands)** and pick your server. You need the Manage Server permission there. No download, no card.
 2. Type `/config` in your server to turn on what you want: logs, welcome, protection, tickets, alerts.
 3. Type `/help` to see everything, or browse below.
 
@@ -149,7 +152,7 @@ Command names are in Portuguese. Their descriptions follow your Discord language
 | `/musica mover` | Move a song in the queue |
 | `/musica limpar` | Clear the queue (current song keeps playing) |
 | `/musica letra` | Show the current song lyrics |
-| `/musica historico` | Recently played — and replay |
+| `/musica historico` | Recently played, and replay |
 | `/musica favoritos` | Your favorite songs |
 | `/musica autoplay` | Keep playing similar songs when the queue ends |
 | `/musica dormir` | Sleep timer with smooth fade-out |
@@ -272,8 +275,8 @@ Command names are in Portuguese. Their descriptions follow your Discord language
 | `/vetorizar` | Turn an image into vector art (PDF + AI) · *Personal plan* |
 | `/conversoes` | Your conversion plan and quota · *Personal plan* |
 | `/download` | Download video, audio or music from any link · *Premium* |
-| `/roubar_emoji` | Steal emojis from other servers · *Premium* |
-| `/roubar_figurinha` | Steal a sticker from a message · *Premium* |
+| `/roubar_emoji` | Copy emojis from other servers · *Premium* |
+| `/roubar_figurinha` | Copy a sticker from a message · *Premium* |
 | `/emoji reacao_automatica` | Toggle the auto reaction on foreign emojis |
 | `/imagem` | AI background removal and upscale · *Personal plan* |
 | `/tts configurar` | Auto TTS settings panel · *Premium* |
@@ -283,6 +286,25 @@ Command names are in Portuguese. Their descriptions follow your Discord language
 | `/tts pular` | Skips the current TTS speech · *Premium* |
 
 </details>
+
+## ✦ Is it safe?
+
+Flow is made by Neko_Kokutan, from 7ZONE. **It doesn't ask for Administrator.** Discord shows you the full list before you add it, and this is what's on it:
+
+| It asks to | Permissions on Discord's list |
+|---|---|
+| Moderate | Kick, ban and time out members, delete messages, see the audit log |
+| Set things up | Manage the server, channels, roles, nicknames (its own too), emojis and events |
+| Talk | See channels, read message history, send messages, links, files and reactions, use threads, slash commands and emojis from other servers, mention @everyone |
+| Use voice | Join calls, speak (voice activity), move members between calls |
+
+- **You stay in charge.** Whoever runs the server can take away any of these permissions, or kick the bot, at any time. A feature that needs a missing permission just won't work.
+- **What it reads.** Messages are checked on the spot for moderation, TTS and levels. They're only saved where the feature needs it, like tickets, suggestions and reminders. DMs only reach it when you use a command there.
+- **What it keeps.** Discord IDs, your server's settings and what each feature needs, like coins, levels and warnings. It doesn't record calls, and it doesn't sell data.
+- **AI features**, translation included, send the text to an outside provider (Groq or Google) to get the reply.
+- **Want your data gone?** Ask on the [support server](https://dc.7zone.com.br).
+
+The full version is in the [Terms](https://bot.7zone.com.br/#termos) and [Privacy](https://bot.7zone.com.br/#privacidade).
 
 ## ✦ Our other apps
 
@@ -297,4 +319,4 @@ Command names are in Portuguese. Their descriptions follow your Discord language
 
 ---
 
-<p><sub>Flow is closed source and runs on the 7ZONE server, so there's nothing to download. <a href="https://bot.7zone.com.br/#termos">Terms</a> · <a href="https://bot.7zone.com.br/#privacidade">Privacy</a> · <a href="https://dc.7zone.com.br">Support</a> · © 7ZONE</sub></p>
+<p><sub>Flow is closed source and runs on 7ZONE's own machines, so there's nothing to download. <a href="https://bot.7zone.com.br/#termos">Terms</a> · <a href="https://bot.7zone.com.br/#privacidade">Privacy</a> · <a href="https://dc.7zone.com.br">Support</a> · © 7ZONE</sub></p>
