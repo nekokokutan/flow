@@ -289,7 +289,7 @@ Command names are in Portuguese. Their descriptions follow your Discord language
 
 ## ✦ Is it safe?
 
-Flow is made by Neko_Kokutan, from 7ZONE. **It doesn't ask for Administrator.** Discord shows you the full list before you add it, and this is what's on it:
+Flow is made by Neko_Kokutan, from 7ZONE. **It doesn't ask for Administrator.** It does ask for some strong ones, like Manage Server, because moderation and setup need them. Discord shows you the full list before you add it, and this is what's on it:
 
 | It asks to | Permissions on Discord's list |
 |---|---|
@@ -300,7 +300,7 @@ Flow is made by Neko_Kokutan, from 7ZONE. **It doesn't ask for Administrator.** 
 
 - **You stay in charge.** Whoever runs the server can take away any of these permissions, or kick the bot, at any time. A feature that needs a missing permission just won't work.
 - **What it reads.** Messages are checked on the spot for moderation, TTS and levels. They're only saved where the feature needs it, like tickets, suggestions and reminders. DMs only reach it when you use a command there.
-- **What it keeps.** Discord IDs, your server's settings and what each feature needs, like coins, levels and warnings. It doesn't record calls, and it doesn't sell data.
+- **What it keeps.** Discord IDs, your server's settings and what each feature needs, like coins, levels, warnings, staff notes and the name history behind `/perfil_historico`. It doesn't record calls, and it doesn't sell data.
 - **AI features**, translation included, send the text to an outside AI provider to get the reply. The [Privacy](https://bot.7zone.com.br/#privacidade) page says which ones.
 - **Want your data gone?** Ask on the [support server](https://dc.7zone.com.br).
 
