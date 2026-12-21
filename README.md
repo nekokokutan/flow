@@ -18,9 +18,10 @@
 
 <br>
 
+<p align="center"><img src="media/fish.gif" alt="Fishing" width="100%"></p>
+
 <p align="center"><img src="media/highlights.png" alt="Protection, moderation, tickets, roles and welcome, giveaways and polls, music, fishing and economy, minigames, translation, social alerts, artist cards, easy setup." width="100%"></p>
 
-<p align="center"><img src="media/fish.gif" alt="Fishing" width="100%"></p>
 <p align="center"><img src="media/music.gif" alt="Music" width="100%"></p>
 <p align="center"><img src="media/ticket.gif" alt="Tickets" width="100%"></p>
 <p align="center"><img src="media/guard.gif" alt="Anti-nuke" width="100%"></p>
