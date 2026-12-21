@@ -295,13 +295,13 @@ Flow is made by Neko_Kokutan, from 7ZONE. **It doesn't ask for Administrator.** 
 |---|---|
 | Moderate | Kick, ban and time out members, delete messages, see the audit log |
 | Set things up | Manage the server, channels, roles, nicknames (its own too), emojis and events |
-| Talk | See channels, read message history, send messages, links, files and reactions, use threads, slash commands and emojis from other servers, mention @everyone |
+| Talk | See channels, read message history, send messages, links, files and reactions, use threads, slash commands and emojis from other servers, mention `@everyone` |
 | Use voice | Join calls, speak (voice activity), move members between calls |
 
 - **You stay in charge.** Whoever runs the server can take away any of these permissions, or kick the bot, at any time. A feature that needs a missing permission just won't work.
 - **What it reads.** Messages are checked on the spot for moderation, TTS and levels. They're only saved where the feature needs it, like tickets, suggestions and reminders. DMs only reach it when you use a command there.
 - **What it keeps.** Discord IDs, your server's settings and what each feature needs, like coins, levels and warnings. It doesn't record calls, and it doesn't sell data.
-- **AI features**, translation included, send the text to an outside provider (Groq or Google) to get the reply.
+- **AI features**, translation included, send the text to an outside AI provider to get the reply. The [Privacy](https://bot.7zone.com.br/#privacidade) page says which ones.
 - **Want your data gone?** Ask on the [support server](https://dc.7zone.com.br).
 
 The full version is in the [Terms](https://bot.7zone.com.br/#termos) and [Privacy](https://bot.7zone.com.br/#privacidade).
