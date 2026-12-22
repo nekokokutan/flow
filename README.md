@@ -6,13 +6,16 @@
 
 <p align="center">
   Moderation, tickets, roles, music, fishing, minigames and translation in one place.<br>
-  Add it to your server, open <code>/config</code> and you're set. Verified by Discord.<br>
-  <sub>Command names are in Portuguese, their descriptions show up in Portuguese or English.</sub>
+  Add it to your server, open <code>/config</code> and you're set. Verified by Discord.
 </p>
 
 <p align="center">
   <a href="https://discord.com/oauth2/authorize?client_id=1511371146585571438&permissions=1421084191990&scope=bot%20applications.commands"><img src="media/add.png" alt="Add Flow to your Discord server, free" width="340"></a>
 </p>
+
+<p align="center"><b>What it asks for:</b> kick, ban and time out members, delete messages, and manage the server, channels and roles. <b>Never Administrator.</b> <a href="#-is-it-safe">Full list and why</a></p>
+<p align="center"><b>Free:</b> moderation, tickets, roles, fishing, minigames, translation and 20-minute music sessions. <b>Premium extras:</b> AI chat, TTS, downloads and music with no time limit. <a href="#-free-and-what-premium-adds">Compare</a></p>
+<p align="center"><b>Heads-up:</b> command names are in Portuguese, like <code>/sorteio</code> for a giveaway. As you type, Discord explains each one in English or Portuguese.</p>
 
 <p align="center"><a href="#-free-and-what-premium-adds">What's free</a> · <a href="#-is-it-safe">Is it safe?</a> · <a href="https://dc.7zone.com.br">Try it on the 7ZONE Discord</a> · <a href="https://bot.7zone.com.br">Website</a> · <a href="#-every-command">Every command</a></p>
 
@@ -59,7 +62,7 @@ There's also **7ZONE Play**, a Discord Activity with games and rankings you can 
 
 ## ✦ Every command
 
-Command names are in Portuguese. Their descriptions follow your Discord language (Portuguese or English).
+**Only the command names are in Portuguese.** Type `/` and Discord shows what each one does in your language (Portuguese or English). The list below has it in English too.
 
 <details>
 <summary><b>🛡️ Moderation and protection</b> · 29 commands</summary>
@@ -307,6 +310,16 @@ Flow is made by Neko_Kokutan, from 7ZONE. **It doesn't ask for Administrator.** 
 - **Your data:** what each app keeps, what goes online and how to delete it, in plain words, is in [Privacy](PRIVACY.md#flow-the-discord-bot).
 
 The full version is in the [Terms](https://bot.7zone.com.br/#termos) and [Privacy](https://bot.7zone.com.br/#privacidade).
+
+<details>
+<summary><b>🇧🇷 Em português</b></summary>
+<br>
+
+O **Flow** junta moderação, tickets, cargos, música, pesca, minijogos e tradução num bot só. Adicionar é grátis, e ele **nunca pede Administrador**. O Premium e o Elite liberam IA, TTS, downloads e música sem limite de tempo. Depois de adicionar, digite `/config`.
+
+**[Adicionar ao Discord](https://discord.com/oauth2/authorize?client_id=1511371146585571438&permissions=1421084191990&scope=bot%20applications.commands)** · **[Site](https://bot.7zone.com.br)**
+
+</details>
 
 ## ✦ Come say hi
 
