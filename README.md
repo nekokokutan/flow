@@ -308,6 +308,10 @@ Flow is made by Neko_Kokutan, from 7ZONE. **It doesn't ask for Administrator.** 
 
 The full version is in the [Terms](https://bot.7zone.com.br/#termos) and [Privacy](https://bot.7zone.com.br/#privacidade).
 
+## ✦ Come say hi
+
+Found a bug? Got an idea for Flow? Need a hand? Tell us on the **[7ZONE Discord](https://dc.7zone.com.br)**. English and Portuguese are both fine.
+
 ## ✦ Our other apps
 
 <p align="center">
