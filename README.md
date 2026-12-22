@@ -28,9 +28,9 @@
 <p align="center"><img src="media/music.gif" alt="Music" width="100%"></p>
 <p align="center"><img src="media/ticket.gif" alt="Tickets" width="100%"></p>
 <p align="center"><img src="media/guard.gif" alt="Anti-nuke" width="100%"></p>
-<p align="center"><img src="media/translate-3.gif" alt="Right-click a message, Apps, Traduzir mensagem: the translation shows up only for you" width="100%"></p>
+<p align="center"><img src="media/translate-4.gif" alt="Right-click a message, Apps, Translate message: the translation shows up only for you" width="100%"></p>
 
-<p align="center"><sub>Recreated in Discord's look with the bot's real messages and buttons. Names, songs and fish are made up for the demo. "Traduzir mensagem" means "translate message".</sub></p>
+<p align="center"><sub>Recreated in Discord's look with the bot's real messages and buttons. Names, songs and fish are made up for the demo.</sub></p>
 
 ## ✦ Free, and what Premium adds
 
@@ -128,7 +128,7 @@ There's also **7ZONE Play**, a Discord Activity with games and rankings you can 
 | `/ticket_config` | [Admin] Tickets category and logs channel |
 | `/ticket_fechar` | Close the current ticket |
 | `/ticket_add` | Add a member to the ticket |
-| **Traduzir mensagem** (right-click a message → Apps) | Translate any message into your language. Free |
+| **Translate message** (right-click a message → Apps) | Translate any message into your language. Free |
 | `/clima` | See today's weather and how it affects fishing |
 | `/previsao` | Weather forecast for the next 5 days |
 
