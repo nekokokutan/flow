@@ -28,9 +28,9 @@
 <p align="center"><img src="media/music.gif" alt="Music" width="100%"></p>
 <p align="center"><img src="media/ticket.gif" alt="Tickets" width="100%"></p>
 <p align="center"><img src="media/guard.gif" alt="Anti-nuke" width="100%"></p>
-<p align="center"><img src="media/translate.gif" alt="Translate a message" width="100%"></p>
+<p align="center"><img src="media/translate-3.gif" alt="Right-click a message, Apps, Traduzir mensagem: the translation shows up only for you" width="100%"></p>
 
-<p align="center"><sub>Recreated in Discord's look with the bot's real messages and buttons. Names, songs and fish are made up for the demo.</sub></p>
+<p align="center"><sub>Recreated in Discord's look with the bot's real messages and buttons. Names, songs and fish are made up for the demo. "Traduzir mensagem" means "translate message".</sub></p>
 
 ## ✦ Free, and what Premium adds
 
