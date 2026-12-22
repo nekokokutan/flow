@@ -304,6 +304,7 @@ Flow is made by Neko_Kokutan, from 7ZONE. **It doesn't ask for Administrator.** 
 - **What it keeps.** Discord IDs, your server's settings and what each feature needs, like coins, levels, warnings, staff notes and the name history behind `/perfil_historico`. It doesn't record calls, and it doesn't sell data.
 - **AI features**, translation included, send the text to an outside AI provider to get the reply. The [Privacy](https://bot.7zone.com.br/#privacidade) page says which ones.
 - **Want your data gone?** Ask on the [support server](https://dc.7zone.com.br).
+- **Your data:** what each app keeps, what goes online and how to delete it, in plain words, is in [Privacy](PRIVACY.md#flow-the-discord-bot).
 
 The full version is in the [Terms](https://bot.7zone.com.br/#termos) and [Privacy](https://bot.7zone.com.br/#privacidade).
 
