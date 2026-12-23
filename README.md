@@ -29,6 +29,7 @@
 <p align="center"><img src="media/ticket.gif" alt="Tickets" width="100%"></p>
 <p align="center"><img src="media/guard.gif" alt="Anti-nuke" width="100%"></p>
 <p align="center"><img src="media/translate-4.gif" alt="Right-click a message, Apps, Translate message: the translation shows up only for you" width="100%"></p>
+<p align="center"><img src="media/giveaway-2.gif" alt="Giveaway: click Enter to join, click again and Flow says you are already in, with a button to leave. Here the winner is told privately" width="100%"></p>
 
 <p align="center"><sub>Recreated in Discord's look with the bot's real messages and buttons. Names, songs and fish are made up for the demo.</sub></p>
 
@@ -46,7 +47,7 @@
 | AI chat, TTS, video and audio download, copying emojis from other servers | | ✓ |
 | Channel that translates everything by itself | | ✓ |
 
-**Premium** has no price of its own: you get it by boosting the [7ZONE Discord](https://dc.7zone.com.br) (a boost is a paid Discord perk, also included with Nitro). It covers 2 servers of up to 100 members. **Elite** is a monthly plan per server, with a **14-day free trial**. Details and prices at [bot.7zone.com.br](https://bot.7zone.com.br).
+**Premium** has no price of its own: you get it by boosting the [7ZONE Discord](https://dc.7zone.com.br) (a boost is a paid Discord perk, also included with Nitro). It covers up to 2 servers, with up to 200 members in total between them. **Elite** is a monthly plan for 1 server, with a **14-day free trial**. Details and prices at [bot.7zone.com.br](https://bot.7zone.com.br).
 
 File conversion (`/conversao`), vectorizing (`/vetorizar`) and image tools (`/imagem`) are personal: they work for whoever boosts 7ZONE or bought a plan, not for the whole server.
 
@@ -113,8 +114,8 @@ There's also **7ZONE Play**, a Discord Activity with games and rankings you can 
 | `/arte troca` | Start an art trade (secret santa) |
 | `/arte troca_minha` | Show who you draw for |
 | `/frase` | A random roast, no repeats |
-| `/sorteio` | Create a giveaway |
-| `/sorteio_forcar` | [Admin] End a giveaway now |
+| `/sorteio` | Create a giveaway people join with one button |
+| `/sorteios` | [Admin] See, change, end or cancel giveaways |
 | `/enquete` | Create a poll with up to 5 options |
 | `/help` | Show all bot commands |
 | `/idioma` | Choose the bot language |
@@ -316,6 +317,10 @@ The full version is in the [Terms](https://bot.7zone.com.br/#termos) and [Privac
 <br>
 
 O **Flow** junta moderação, tickets, cargos, música, pesca, minijogos e tradução num bot só. Adicionar é grátis, e ele **nunca pede Administrador**. O Premium e o Elite liberam IA, TTS, downloads e música sem limite de tempo. Depois de adicionar, digite `/config`.
+
+**Sorteio:** crie com `/sorteio`. As pessoas entram clicando em **Participar**, e você escolhe se o ganhador aparece no canal ou fica em particular. Para mudar ou encerrar, use `/sorteios`.
+
+**Planos:** o Premium vem do boost no [Discord da 7ZONE](https://dc.7zone.com.br) e vale para até 2 servidores, com até 200 membros somando os dois. O Elite é mensal, vale para 1 servidor e tem 14 dias de teste grátis.
 
 **[Adicionar ao Discord](https://discord.com/oauth2/authorize?client_id=1511371146585571438&permissions=1421084191990&scope=bot%20applications.commands)** · **[Site](https://bot.7zone.com.br)**
 
